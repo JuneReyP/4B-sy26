@@ -1,0 +1,35 @@
+div{
+    background-color: grey;
+    padding: 20px;
+    margin-top: 2px;
+}
+
+#sample{
+    color: white;
+}
+
+.sample2{
+    color: greenyellow;
+    text-align: center;
+    padding-bottom: 50px;
+    margin-top: 50px;
+}
+
+.sample3{
+    font-size: 10px;
+    font-family: arial;
+}
+
+.sample4{
+    border: 3px solid black;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+h1, p, button{
+    background-color: antiquewhite;
+}
