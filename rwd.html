@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* your default design start */
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container {
+            display: grid;
+            background-color: rgb(208, 249, 249);
+            height: 100vh;
+        }
+
+        .header{
+            text-align: center;
+        }
+
+        .content{
+            height: 80vh;
+            padding: 5px;
+        }
+
+        .header, .sidebar, .content,.sidebar1,.footer{
+            background-color: grey;
+            margin: 1px;
+        }
+        /* your default design end */
+
+        /* grid layout conditions and settings start */
+        /* cellphons/small devices layout start */
+        @media (min-width: 600px){
+            .container{
+                grid-template-columns: 1fr;
+            }
+        }
+         /* cellphons/small devices end */
+
+         /* tablets screens layout start */
+        @media (min-width: 768px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+            .header{
+                grid-column-start: 1;
+                grid-column-end: 4;
+            }
+            .sidebar{
+                grid-column-start: 1;
+                grid-column-end: 2;
+            }
+            .content{
+                grid-column: 2/4;
+            }
+            .sidebar1{
+                grid-column: 1/4;
+            }
+            .footer{
+                grid-column: 1/4;
+            }
+        }
+        /* tablets screens layout end */
+
+        /* big screens(laptops/computers) layout start */
+        @media (min-width: 992px){
+            .container{
+                grid-template-columns: repeat(5, 1fr); /*1fr 1fr 1fr 1fr 1fr*/
+            }
+            .header{
+                grid-column: 1/6;
+            }
+            .sidebar{
+                grid-column: 1/2;
+            }
+            .content{
+                grid-column: 2/5;
+            }
+            .sidebar1{
+                grid-column: 5/6;
+            }
+            .footer{
+                grid-column: 1/6;
+            }
+        }
+        /* big screens(laptops/computers) layout start */
+        /* grid layout conditions and settings end */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">header</div>
+        <div class="sidebar">Left sidebar</div>
+        <div class="content">
+            <h1>Lorem ipsum dolor sit amet consectetur adipisicing.</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae ratione earum illum dolores repellendus, nulla, hic eius libero suscipit ipsam ut iste quis perferendis aliquam qui pariatur deserunt asperiores commodi?</p>
+        </div>
+        <div class="sidebar1"> Rightsidebar</div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+
+</html>
